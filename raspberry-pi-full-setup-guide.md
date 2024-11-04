@@ -14,7 +14,7 @@
 ### Step 2: Login via ssh
 - `ssh pi@matrix.local`
 - This puts you in the `/home/pi` directory
-- Use `pwd` to confirm where you are throughout this process
+- You can use `pwd` to confirm where you are throughout this process
 
 ### Step 3: Update packages and install git
 - `sudo apt update` (get latest packages)
