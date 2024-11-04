@@ -68,7 +68,7 @@
 - `source .venv/bin/activate`
 - `cd impl/`
 - `sudo ../.venv/bin/python3 controller_v3.py`
-- Go to the outputted URL and paste the url you're redirected to
+- After running, follow instructions provided in the console. Pasted link should begin with http://localhost:8080/callback
 - After successful authorization, play a song and the display will appear!
 
 ---
