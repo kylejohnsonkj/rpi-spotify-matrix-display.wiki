@@ -74,7 +74,7 @@
 ---
 
 > [!TIP]
-> You can enable the controller to run automatically when your pi boots up. Just follow the steps below! 
+> You can enable the matrix to run automatically when your pi boots up. Just follow the steps below! 
 
 ### Step 11: Setting up autostart at login
 - sudo vi /etc/systemd/system/matrix.service
