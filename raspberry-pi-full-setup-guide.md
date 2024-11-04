@@ -98,4 +98,4 @@ WantedBy=default.target
 - `cd /home/pi/`
 - `vi .bash_aliases`, add `alias matrix='sudo service matrix'`
 - `source .bash_aliases`
-- Now you can type `matrix start`, `matrix stop`, `matrix restart`
+- Now you can type `matrix start`, `matrix stop`, `matrix restart`!
