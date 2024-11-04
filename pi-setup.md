@@ -1,7 +1,8 @@
 Step 0: Raspberry Pi Imager
 - Choose your Raspberry Pi
 - Select Raspberry Pi OS (Other) - OS Lite (64bit)
-- Set hostname (I put matrix), set pass (I kept user as pi), setup wifi/locale
+- Set hostname (I put matrix), set pass (I kept user as pi)
+- Enter wifi credentials
 - Enable ssh using password
 - When done, insert microSD card in pi and wait a few min for boot up
 
