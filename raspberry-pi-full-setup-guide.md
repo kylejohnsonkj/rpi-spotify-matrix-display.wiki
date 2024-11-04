@@ -4,6 +4,7 @@
 > If your pi is already up and running, you can likely jump to [Step 4](#step-4-clone-and-enter-the-repo)!
 
 ### Step 1: Raspberry Pi Imager
+- [Download here](https://www.raspberrypi.com/software/)
 - Choose your Raspberry Pi
 - Select `Raspberry Pi OS (Other) - OS Lite (64bit)`
 - Set hostname (I put matrix), set pass (I kept user as pi)
