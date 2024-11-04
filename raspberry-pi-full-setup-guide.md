@@ -1,5 +1,3 @@
-# raspberry pi full setup guide
-
 > [!NOTE]
 > This guide covers setup for a brand new Raspberry Pi.
 >
