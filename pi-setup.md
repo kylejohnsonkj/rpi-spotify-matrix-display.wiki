@@ -1,7 +1,9 @@
 # raspberry pi full setup guide
 
 > [!NOTE]
-> This guide covers setup for a brand new pi. If your raspberry pi is already up and running, you can likely jump to [Step 4](#step-4-clone-and-enter-the-repo)!
+> This guide covers setup for a brand new Raspberry Pi.
+>
+> If your pi is already up and running, you can likely jump to [Step 4](#step-4-clone-and-enter-the-repo)!
 
 ### Step 1: Raspberry Pi Imager
 - Choose your Raspberry Pi
