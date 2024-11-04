@@ -42,7 +42,7 @@
 - `source .venv/bin/activate`
     - You should now see (.venv) before your shell prompt
 - use `which python3` to confirm path
-    - `/home/pi/rpi-spotify-matrix-display/.venv/bin/python3`
+    - should be `/home/pi/rpi-spotify-matrix-display/.venv/bin/python3`
 
 ### Step 7: Install requirements using venv python3
 - `sudo .venv/bin/python3 -m pip install -r requirements.txt`
