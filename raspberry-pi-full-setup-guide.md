@@ -78,7 +78,7 @@
 > You can enable the matrix to run automatically when your pi boots up. Just follow the steps below! 
 
 ### Step 11: Setting up autostart at login
-- sudo vi /etc/systemd/system/matrix.service
+- `sudo vi /etc/systemd/system/matrix.service`
 - Paste the following contents:
 ```
 [Unit]
