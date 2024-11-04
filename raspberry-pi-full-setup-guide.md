@@ -30,6 +30,7 @@
 - `cd rpi-spotify-matrix-display/`
 
 ### Step 5: Update config.ini with Spotify credentials
+- Review [Spotify Pre-Setup](https://github.com/kylejohnsonkj/rpi-spotify-matrix-display?tab=readme-ov-file#spotify-pre-setup)
 - `vi config.ini`
 - Adjust `hardware_mapping` and other options if necessary
     - https://github.com/hzeller/rpi-rgb-led-matrix?tab=readme-ov-file#changing-parameters-via-command-line-flags
