@@ -33,7 +33,7 @@
 - `vi config.ini`
 - Adjust `hardware_mapping` and other options if necessary
     - https://github.com/hzeller/rpi-rgb-led-matrix?tab=readme-ov-file#changing-parameters-via-command-line-flags
-- For vim: edit by tapping `i`, tap esc then `:wq` enter to save
+- For vim: edit by tapping `i`, tap `esc` then `:wq` enter to save
 
 ### Step 6: Setup python virtual environment
 - `python3 -m venv .venv`
