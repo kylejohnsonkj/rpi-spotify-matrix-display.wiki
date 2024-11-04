@@ -1,5 +1,3 @@
-# rpi-spotify-matrix-display - full pi setup
-
 Step 0: Raspberry Pi Imager
 - Choose your Raspberry Pi
 - Select Raspberry Pi OS (Other) - OS Lite (64bit)
