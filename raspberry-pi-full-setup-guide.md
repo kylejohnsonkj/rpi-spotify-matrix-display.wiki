@@ -37,7 +37,7 @@
     - https://github.com/hzeller/rpi-rgb-led-matrix?tab=readme-ov-file#changing-parameters-via-command-line-flags
 - For vim: edit by tapping `i`, tap `esc` then enter `:wq` to save
 
-### Step 6: Setup a python [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
+### Step 6: Create a python [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
 - `python3 -m venv .venv`
 - `source .venv/bin/activate`
     - You should now see (.venv) before your shell prompt
